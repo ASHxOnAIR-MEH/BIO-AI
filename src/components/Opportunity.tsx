@@ -102,7 +102,7 @@ export default function Opportunity() {
                   <span className="text-green-400">ARE NOW OPEN</span>
                 </h3>
                 <p className="text-sm sm:text-base text-white/75 leading-relaxed max-w-2xl">
-                  Applications are open for the current Bio-AI incubation cohort. Submit your application before the deadline and become part of the Bio-AI innovation ecosystem.
+                  Applications are open for the current Bio-AI incubation cohort. Submit your application and become part of the Bio-AI innovation ecosystem.
                 </p>
               </div>
 

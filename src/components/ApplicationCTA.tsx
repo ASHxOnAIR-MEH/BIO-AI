@@ -63,9 +63,6 @@ export default function ApplicationCTA() {
                 <span className="inline-block bg-white/10 text-white text-[10px] sm:text-xs font-bold px-4 py-2 rounded-full uppercase tracking-widest backdrop-blur-md">
                   Applications Open
                 </span>
-                <span className="text-bio-green text-xs sm:text-sm font-semibold uppercase tracking-widest">
-                  Deadline: 20 September 2026
-                </span>
               </div>
             </motion.div>
 
