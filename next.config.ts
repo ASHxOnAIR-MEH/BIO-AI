@@ -9,9 +9,10 @@ const isKioskDeployment =
   Boolean(process.env.VERCEL_URL?.toLowerCase().includes("kiosk"));
 
 const nextConfig: NextConfig = {
-  // Emits a self-contained server in .next/standalone for the Docker image.
-  // Vercel ignores this setting, so Vercel deployments are unaffected.
-  output: "standalone",
+  // Emits a self-contained server in .next/standalone for Docker builds.
+  // Disabled on Vercel (process.env.VERCEL === "1") where Next 16 standalone
+  // breaks Vercel's onBuildComplete trace lookup (.next/next-server.js.nft.json).
+  output: process.env.VERCEL ? undefined : "standalone",
   async redirects() {
     if (isKioskDeployment) {
       return [
